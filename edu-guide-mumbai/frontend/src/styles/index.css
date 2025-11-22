@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-neutral-50 text-neutral-700 font-sans;
+  }
+  
+  h1 {
+    @apply text-h1 text-neutral-900;
+  }
+  
+  h2 {
+    @apply text-h2 text-neutral-900;
+  }
+  
+  h3 {
+    @apply text-h3 text-neutral-900;
+  }
+  
+  h4 {
+    @apply text-h4 text-neutral-900;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 bg-primary-500 text-white rounded-lg font-semibold text-body
+           hover:bg-primary-100 hover:text-primary-500 active:bg-primary-700 active:scale-98
+           transition-all duration-200 ease-out;
+  }
+  
+  .btn-secondary {
+    @apply px-6 py-3 bg-neutral-0 text-primary-500 border border-primary-500 rounded-lg font-semibold text-body
+           hover:bg-primary-100 active:scale-98
+           transition-all duration-200 ease-out;
+  }
+  
+  .input-field {
+    @apply h-11 px-4 bg-neutral-0 border border-neutral-400 rounded-md text-body text-neutral-700
+           placeholder:text-neutral-400
+           focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-primary-500
+           transition-all duration-200 ease-out;
+  }
+  
+  .card {
+    @apply bg-neutral-0 rounded-lg shadow-md border border-neutral-400 p-lg
+           hover:shadow-lg hover:-translate-y-1
+           transition-all duration-250 ease-out;
+  }
+  
+  .container-main {
+    @apply max-w-container mx-auto px-6;
+  }
+  
+  .search-bar {
+    @apply h-14 px-4 bg-neutral-0 border border-neutral-400 rounded-md shadow-md text-body
+           focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-primary-500 focus:shadow-lg
+           transition-all duration-200 ease-out;
+  }
+  
+  .category-pill {
+    @apply px-4 py-2 bg-primary-100 text-primary-500 rounded-full text-small font-medium shadow-sm
+           hover:bg-primary-500 hover:text-white cursor-pointer
+           transition-all duration-200 ease-out;
+  }
+  
+  .tag {
+    @apply px-3 py-1 bg-primary-100 text-primary-500 rounded-md text-small font-medium;
+  }
+  
+  .star-rating {
+    @apply flex items-center gap-1 text-warning;
+  }
+}
+
+@layer utilities {
+  .scale-98 {
+    transform: scale(0.98);
+  }
+  
+  .transition-250 {
+    transition-duration: 250ms;
+  }
+}
